@@ -1,0 +1,7 @@
+site_name: Router IP Guide Networking Docs
+site_description: Technical documentation covering RFC 1918 router gateway separation, mesh bridge mode, and static DHCP allocation.
+site_url: https://routeripguide.readthedocs.io/
+theme:
+  name: material
+nav:
+  - Mesh & Gateway Isolation: index.md
