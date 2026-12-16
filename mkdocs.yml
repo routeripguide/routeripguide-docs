@@ -21,4 +21,5 @@ theme:
         name: Switch to light mode
 nav:
   - Mesh & Gateway Isolation (10.0.0.1 vs 192.168.1.1): index.md
+  - Netgear Extender Recovery (192.168.1.250): netgear-extender-192-168-1-250.md
   - Fiber ONT Isolation (192.168.10.1 vs 192.168.1.1): fiber-ont-192-168-10-1-vs-192-168-1-1.md
