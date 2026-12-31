@@ -25,3 +25,4 @@ nav:
   - Fiber ONT Isolation (192.168.10.1 vs 192.168.1.1): fiber-ont-192-168-10-1-vs-192-168-1-1.md
   - DHCP Option 3 & Metrics (192.168.1.1): router-192-168-1-1-dhcp-gateway-reset.md
   - Duplicate WSD & Default Printer Fix: wsd-duplicate-default-printer-fix.md
+  - Printer Firmware vs. Driver (TLS & IPP): printer-firmware-vs-windows-driver-ipp.md
